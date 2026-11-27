@@ -1,0 +1,5 @@
+1000x600 canvas 1920x1080: viewport 10,25 980x551
+1000x400 canvas 1920x1080: viewport 163,10 675x380
+1001x601 canvas 1920x1080: viewport 10,25 981x551
+600x1000 canvas 1080x1920: viewport 25,10 551x980
+Preview geometry checks passed

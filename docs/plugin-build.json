@@ -1,8 +1,10 @@
 {
-  "date": "2026-11-27T09:23:00.555Z",
+  "date": "2026-11-27T09:26:14.725Z",
   "architecture": "Windows x64",
   "source": "plugin/src/preview-control.cpp",
   "geometryTest": "pass",
-  "installedHashMatches": true,
-  "sha256": "5856639cf7b0a9eb0209e137270bd350f7da61d3896030b55597e3384b681d1f"
+  "debugPath": "pt02-preview-control.pdb",
+  "containsLocalHomePath": false,
+  "sha256": "aa21836edba4f197cb63ec2f8fb84fe6eb3d7bc703a72c819a8578cf0c5395d2",
+  "installedRuntime": "Application Control blocked prior identical-code build; latest distribution changes only PDB metadata"
 }

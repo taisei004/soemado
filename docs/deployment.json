@@ -1,0 +1,17 @@
+{
+  "url": "https://soemado.now-task.workers.dev",
+  "cloudflareVersion": "870bb00e-5e26-461e-93f0-1ac1f1ea30af",
+  "verifiedAt": "2026-11-27T09:27:23.030Z",
+  "files": {
+    "worker.mjs": "8feda42e6a589def79820808bede0dce7639715ed29c109a9aaf4cbddab67665",
+    "domain.mjs": "33249fa040b9814eda851897720b607bc65adc8a51c3233dd42feb615878aaf0",
+    "wrangler.jsonc": "6fb5345fecd5e34ee48072abd50086bb6ec9f37a3fd7e7966f8e1f45d630bafc",
+    "public/access.js": "da84eda4dbc6758ee83144a4c21b476d70a7e188845f8427a21cf84329d7d799",
+    "public/app.js": "a3ebb30c5473d132538c7431bd0f020de4a2145e27b6b17afc51ac41346f9e49",
+    "public/index.html": "20e7845f0332a9604644bb6a8f8abfc04b3f85960cdc76d9be0613c59ca11104",
+    "public/monitor.html": "06ca45655aa3217b721c20dfa19615b554e951c64e7cd14e3e5a441e34d98425",
+    "public/monitor.js": "e0844ad5f2092ecbe5a6266a53185c4315d46f9c518ef2826176d8a0ce969a28",
+    "public/shared.js": "a879bea2b7f7ff3343fed4b2b747ce640999faba121837a3d5b1df9982e77240",
+    "public/style.css": "f5c13315c9f8377be59305c28c7fd5adf7e3bdbd26116dc5f761c4b37d894f35"
+  }
+}

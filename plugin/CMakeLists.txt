@@ -36,6 +36,11 @@ endif()
 
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE src/preview-control.cpp)
 
+# Keep the developer's absolute home directory out of distributed DLL metadata.
+if(WIN32)
+  target_link_options(${CMAKE_PROJECT_NAME} PRIVATE /PDBALTPATH:pt02-preview-control.pdb)
+endif()
+
 set_target_properties_plugin(${CMAKE_PROJECT_NAME} PROPERTIES OUTPUT_NAME ${_name})
 
 include(CTest)

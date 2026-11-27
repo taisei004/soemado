@@ -2,6 +2,8 @@
 
 確認日: 2026年11月27日。Web版のChrome検証とOBS実機検証を混同しないための手順です。
 
+ユーザーから、公開URLをOBSブラウザソースに設定するとモニター画面が映ることを確認したとの報告あり。標準「操作」内でのボタン操作は確認待ち。
+
 ## A. OBS標準「操作」
 
 1. 制作者用の準備画面URLを開き、2枚以上の画像を登録。「表示する」を押す。
@@ -32,11 +34,16 @@
 
 `%APPDATA%\obs-studio\logs\` の最新ログで `pt02-preview-control` を検索する。`Loaded Modules`への掲載と、`not loaded`を区別する。
 
-11/19の記録にはApplication Controlによる拒否（4551）があった。11/27にユーザーはメニュー表示ありと報告している。更新版DLLの読み込み・操作は今回未確認。セキュリティ設定を無効にせず、標準「操作」の確認結果を別途残す。
+11/19の記録にはApplication Controlによる拒否（4551）があった。11/27の作業開始時にユーザーはメニュー表示ありと報告していたが、同日18:23の再起動ログでも更新DLLの読み込みが拒否された。直接操作はこの前提段階で不合格で、その後の操作は未実施。セキュリティ設定を無効にせず、標準「操作」の確認結果を別途残す。
+
+更新DLLはAuthenticode検査で `NotSigned`。このPCの利用可能なコード署名証明書は見つからなかった。Smart App Controlは未認識・未署名コードを拒否することがあり、信頼された発行元のコード署名が標準的な対応となる。自己署名だけでの一般配布対応は保証できず、アプリ単位の許可機能もない。署名証明書の新規購入や有料契約は行っていない。
+
+- [Microsoft: Smart App Control対応のコード署名](https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control)
+- [Microsoft: よくある質問](https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)
 
 ## 記録用
 
 | 確認対象 | 日時・環境 | 合格／不合格 | 観察・ログ |
 | --- | --- | --- | --- |
 | A: 標準「操作」 | 未記入 | 未実施 | 本番URLのブラウザ検証とは別 |
-| B: 通常プレビュー直接操作 | 未記入 | 未実施 | 更新DLLのビルド・座標テストは合格 |
+| B: 通常プレビュー直接操作 | 11/27 18:23 / OBS 32.2.2 | 不合格 | Application Controlが更新DLLを拒否。ビルド・座標テストは合格 |
