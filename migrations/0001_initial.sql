@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS projects (
+ id TEXT PRIMARY KEY,
+ edit_hash TEXT NOT NULL,
+ control_hash TEXT NOT NULL,
+ state TEXT NOT NULL,
+ revision INTEGER NOT NULL DEFAULT 0,
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS images (
+ id TEXT PRIMARY KEY,
+ project_id TEXT NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+ mime TEXT NOT NULL,
+ bytes INTEGER NOT NULL,
+ content BLOB NOT NULL
+);
+CREATE INDEX IF NOT EXISTS images_project ON images(project_id);

@@ -1,0 +1,99 @@
+{
+  "origin": "https://soemado.now-task.workers.dev",
+  "date": "2026-11-27T09:21:18.695Z",
+  "results": [
+    {
+      "name": "初回アクセス・登録キーによる作成制限",
+      "status": "pass"
+    },
+    {
+      "name": "専用準備画面の作成・復元",
+      "status": "pass"
+    },
+    {
+      "name": "複数画像の追加",
+      "status": "pass"
+    },
+    {
+      "name": "ドラッグ＆ドロップによる追加",
+      "status": "pass"
+    },
+    {
+      "name": "画像の並べ替え・キーボードで操作可能な代替ボタン",
+      "status": "pass"
+    },
+    {
+      "name": "ドラッグによる並べ替え",
+      "status": "pass"
+    },
+    {
+      "name": "画像選択・表示・前後切り替え",
+      "status": "pass"
+    },
+    {
+      "name": "表示・非表示の切り替え",
+      "status": "pass"
+    },
+    {
+      "name": "拡大・復帰",
+      "status": "pass"
+    },
+    {
+      "name": "サイズ・カラー変更とプレビュー反映",
+      "status": "pass"
+    },
+    {
+      "name": "保存・再読み込みで設定と画像を復元",
+      "status": "pass"
+    },
+    {
+      "name": "OBS用URL生成・コピー成功",
+      "status": "pass"
+    },
+    {
+      "name": "独立したOBSブラウザコンテキストで画像・設定復元",
+      "status": "pass"
+    },
+    {
+      "name": "OBS相当画面からの画像送り・準備画面同期",
+      "status": "pass"
+    },
+    {
+      "name": "OBS相当画面でモニターをドラッグ",
+      "status": "pass"
+    },
+    {
+      "name": "編集権限分離・未認証・他サイト操作の拒否",
+      "status": "pass"
+    },
+    {
+      "name": "不正ファイルのUI・サーバー側拒否",
+      "status": "pass"
+    },
+    {
+      "name": "JPEG登録と長辺1920pxへの自動縮小",
+      "status": "pass"
+    },
+    {
+      "name": "画像削除",
+      "status": "pass"
+    },
+    {
+      "name": "デスクトップ画面とスクリーンショット",
+      "status": "pass"
+    },
+    {
+      "name": "モバイル表示とスクリーンショット",
+      "status": "pass"
+    },
+    {
+      "name": "キーボード操作とフォーカス表示",
+      "status": "pass"
+    },
+    {
+      "name": "コンソールの未処理エラーなし",
+      "status": "pass"
+    }
+  ],
+  "consoleErrors": []
+}

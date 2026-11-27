@@ -1,0 +1,15 @@
+{
+  "name": "soemado",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "test": "node --test tests/domain.test.mjs",
+    "test:e2e": "node tests/browser.mjs",
+    "db:local": "wrangler d1 migrations apply soemado --local",
+    "db:remote": "wrangler d1 migrations apply soemado --remote"
+  },
+  "devDependencies": {"wrangler": "4.151.1", "playwright": "1.58.2"}
+}

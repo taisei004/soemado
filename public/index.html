@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>そえまど — 準備画面</title><link rel="stylesheet" href="/style.css"></head>
+<body class="setup-page"><a class="skip-link" href="#imageCount">画像の準備へ移動</a>
+<header class="page-header"><div><p class="eyebrow">そえまど</p><h1>話したいものを、画面へ。</h1><p class="lead">画像を並べて準備。配信中はモニターから操作できます。</p></div><a class="link-button" id="openMonitor" href="#" target="_blank">別画面で確認</a></header>
+<section id="accessGate" class="access-gate" hidden><p class="eyebrow">はじめての準備</p><h2>あなただけのモニターを作る</h2><p>登録用キーを入力すると、画像と外観を保存できる専用の準備画面を作成します。</p><form id="createProject"><label for="registrationKey">登録用キー</label><div class="access-input"><input id="registrationKey" type="password" required autocomplete="off"><button type="submit">モニターを作成</button></div></form><p id="accessStatus" role="status" aria-live="polite"></p><p class="settings-note">提出試用版は招待制です。キーをお持ちでない場合は制作者へお問い合わせください。すでに作成した方は、保存した準備画面の専用URLを開いてください。</p></section><nav class="steps" aria-label="使い方"><span>画像を登録</span><span>外観を整える</span><span>OBSへ配置</span></nav><main class="workspace">
+<section class="library"><div class="section-heading"><h2>画像を登録する</h2><span id="imageCount">0枚</span></div>
+<label class="upload-zone" id="dropZone"><span class="upload-icon">＋</span><strong>画像を追加</strong><span>ここへドロップ、またはクリックして選択</span><small>PNG・JPEG / 入力10MBまで / 最大100枚・合計20MB</small><input id="fileInput" type="file" accept="image/png,image/jpeg" multiple></label>
+<p class="library-note">画像を上下にドラッグして並べ替え。矢印でも変更できます。画像は長辺1920pxまで自動調整し、クラウドに保存します。</p><ol id="imageList" class="image-list"></ol><p id="emptyLibrary" class="empty-library">まだ画像がありません。<br>紹介したい画像や、画像として書き出したスライドを追加してください。</p>
+</section>
+<section class="preview-section"><div class="section-heading"><h2>配信プレビュー</h2><span id="saveStatus" role="status">保存済み</span><span id="liveStatus">接続中</span></div>
+<div class="preview-frame"><iframe id="preview" src="about:blank" title="そえまどのプレビュー"></iframe></div>
+<div class="transport"><button data-action="previous">前へ</button><span id="position">0 / 0</span><button data-action="next">次へ</button></div>
+<div class="primary-controls"><button data-action="toggle-visible" id="visibilityButton">表示する</button><button data-action="toggle-expanded" id="expandButton">拡大する</button></div>
+<p id="currentName" class="current-name">表示する画像を追加してください</p>
+<section class="appearance"><div class="section-heading"><h2>外観を整える</h2><button id="resetPosition" class="small-button">位置を初期位置に戻す</button></div>
+<p class="settings-note">大きいときも小さいときも、画像や枠をドラッグして移動できます。位置はそれぞれ自動保存します。</p>
+<p class="brand-setting"><label><input type="checkbox" id="showBrand" checked> モニター右下に「そえまど」を表示する</label></p>
+<div class="size-fields"><label for="smallSize">小さいとき <output id="smallSizeValue">54%</output></label><input id="smallSize" type="range" min="20" max="100" step="1" value="54"><label for="largeSize">大きいとき <output id="largeSizeValue">90%</output></label><input id="largeSize" type="range" min="20" max="100" step="1" value="90"></div>
+<p class="settings-note">サイズは画面の幅に対する割合です。高さが収まらない場合は自動で調整します。</p>
+<div class="color-fields"><label>モニター枠<input id="frameColor" type="color" value="#243337"><span id="frameColorValue">#243337</span></label><label>ボタン<input id="buttonColor" type="color" value="#203034"><span id="buttonColorValue">#203034</span></label></div>
+<p class="preset-label">配色サンプル</p><div id="colorPresets" class="color-presets" aria-label="配色サンプル"></div>
+<p class="preset-label">画像の余白</p><div class="color-fields"><label>余白の色<input id="backgroundColor" type="color" value="#0d1418"><span id="backgroundColorValue">#0D1418</span></label></div><div id="backgroundPresets" class="background-presets" aria-label="余白の色サンプル"></div><p class="settings-note">16:9以外の画像も全体を表示し、余った部分にこの色を使います。</p></section>
+<div class="obs-guide"><h2>OBSへ配置する</h2><p>「ブラウザ」ソースに次のURLを設定。幅1920、高さ1080にします。チェック柄の部分は配信では透明です。</p><div class="url-row"><input id="obsUrl" readonly aria-label="OBS用URL" spellcheck="false"><button id="copyUrl">コピー</button></div><p>通常はソースを右クリックして「操作」で使えます。更新版プラグイン導入後は「ツール → そえまど：操作するソースを選ぶ」で対象を選び、「そえまど：プレビュー操作モード」をONにします。ソースの右クリック →「操作」からも使えます。</p></div>
+<details class="recovery"><summary>準備画面を別のブラウザで開く・保存する</summary><p>このURLは画像や設定を編集できます。自分用に保管し、公開しないでください。OBS用URLにもスライド操作の権限が含まれます。</p><input id="editorUrl" readonly aria-label="準備画面の専用URL"><button id="copyEditor">準備画面のURLをコピー</button><p id="editorCopyStatus" role="status"></p></details></section></main><footer class="app-footer">そえまど · 大学院修了課題 提出試用版 <span>画像と設定を自動保存 · インターネット接続が必要</span></footer><div id="notice" class="notice" role="status" aria-live="polite"></div><script type="module" src="/access.js"></script><script type="module" src="/app.js"></script></body></html>

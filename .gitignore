@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+.local/
+.dev.vars*
+test-results/
+playwright-report/
+plugin/.deps/
+plugin/.tools/
+plugin/build_*/
+plugin/dist/
+release/
+*.log
+*.pdb
+.DS_Store
+plugin/cmake/.CMakeBuildNumber
